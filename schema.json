@@ -113,6 +113,15 @@
         },
         "platform_deps": {
           "type": "object",
+          "propertyNames": {
+            "enum": [
+              "glibc_arm64",
+              "glibc_x64",
+              "macos_arm64",
+              "musl_arm64",
+              "musl_x64"
+            ]
+          },
           "additionalProperties": {
             "type": "array",
             "items": {
