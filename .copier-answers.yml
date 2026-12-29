@@ -1,9 +1,10 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 author_email: pypi@audivir.de
 author_name: Tim Hörmann
 description: Simple package manager for prebuilt binaries in the home directory.
+forge: github
 github_org: zshsetup
 project_name: pmg
 project_slug: pmg
